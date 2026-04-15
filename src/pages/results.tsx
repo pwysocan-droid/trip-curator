@@ -5,20 +5,22 @@ import TripCard from '@/components/TripCard'
 import DurationSlider from '@/components/DurationSlider'
 import styles from '@/styles/Results.module.css'
 
+const MOCK_ANALYSIS = {
+  vibe: 'Sun-baked Provençal village',
+  detail:
+    'Limestone architecture. Narrow streets. Mediterranean light. Small artistic communities. Access to water. Resistance to tourism monoculture.',
+  tags: ['provence', 'artistic', 'slow-time'],
+}
+
 export default function Results() {
-  const [data, setData] = useState<MockData | null>(null)
   const [trips, setTrips] = useState<TripOption[]>([])
-  const [nights, setNights] = useState(5)
+  const [nights, setNights] = useState(4)
   const [loading, setLoading] = useState(true)
 
   useEffect(() => {
-    // Load mock data
     fetch('/data/airbnb-mock-data.json')
       .then((res) => res.json())
       .then((mockData: MockData) => {
-        setData(mockData)
-
-        // Generate trip options for Provence (MVP)
         const curated = curateTripOptions(
           mockData.stays,
           mockData.experiences,
@@ -28,50 +30,58 @@ export default function Results() {
         setTrips(curated)
         setLoading(false)
       })
-      .catch((err) => {
-        console.error('Failed to load data:', err)
-        setLoading(false)
-      })
+      .catch(() => setLoading(false))
   }, [])
-
-  if (loading) {
-    return (
-      <main className={styles.main}>
-        <p>Loading trip options...</p>
-      </main>
-    )
-  }
 
   return (
     <main className={styles.main}>
-      <div className={styles.hero}>
-        <h1>Provence</h1>
-        <p className={styles.vibe}>Sun-baked villages with artistic communities</p>
-      </div>
+      <div className={styles.pageContainer}>
 
-      <div className={styles.controls}>
-        <DurationSlider
-          min={3}
-          max={14}
-          default={5}
-          onChange={setNights}
-        />
-      </div>
+        {/* Hero image */}
+        <div className={styles.hero}>
+          <span className={styles.heroPlaceholder}>Image upload area</span>
+        </div>
 
-      <div className={styles.tripsContainer}>
-        {trips.map((trip, idx) => (
-          <TripCard
-            key={`${trip.stay.id}-${trip.experience.id}-${trip.service.id}`}
-            trip={trip}
-            nights={nights}
-            index={idx + 1}
-          />
-        ))}
-      </div>
+        {/* Analysis + Duration */}
+        <div className={styles.profileRow}>
+          <div>
+            <span className={styles.analysisLabel}>Analysis</span>
+            <p className={styles.vibe}>{MOCK_ANALYSIS.vibe}</p>
+            <p className={styles.vibeDetail}>{MOCK_ANALYSIS.detail}</p>
+            <div className={styles.tags}>
+              {MOCK_ANALYSIS.tags.map((tag) => (
+                <span key={tag} className={styles.tag}>{tag}</span>
+              ))}
+            </div>
+          </div>
 
-      {trips.length === 0 && (
-        <p className={styles.noResults}>No trips found for this region.</p>
-      )}
+          <div className={styles.durationCol}>
+            <DurationSlider
+              min={3}
+              max={14}
+              value={nights}
+              onChange={setNights}
+            />
+          </div>
+        </div>
+
+        {/* Trip options */}
+        <div className={styles.optionsContainer}>
+          {loading && <p className={styles.loading}>Loading options...</p>}
+          {!loading && trips.length === 0 && (
+            <p className={styles.noResults}>No trips found.</p>
+          )}
+          {trips.map((trip, idx) => (
+            <TripCard
+              key={`${trip.stay.id}-${trip.experience.id}-${trip.service.id}`}
+              trip={trip}
+              nights={nights}
+              isLast={idx === trips.length - 1}
+            />
+          ))}
+        </div>
+
+      </div>
     </main>
   )
 }

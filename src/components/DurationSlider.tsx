@@ -3,32 +3,26 @@ import styles from '@/styles/DurationSlider.module.css'
 interface DurationSliderProps {
   min: number
   max: number
-  default: number
+  value: number
   onChange: (nights: number) => void
 }
 
-export default function DurationSlider({min, max, default: defaultValue, onChange}: DurationSliderProps) {
+export default function DurationSlider({min, max, value, onChange}: DurationSliderProps) {
   return (
     <div className={styles.container}>
-      <label className={styles.label}>Trip Duration</label>
-      <div className={styles.sliderWrapper}>
+      <label className={styles.label}>Trip duration</label>
+      <div className={styles.sliderRow}>
         <input
           type="range"
           min={min}
           max={max}
-          defaultValue={defaultValue}
+          value={value}
           onChange={(e) => onChange(parseInt(e.target.value))}
           className={styles.slider}
         />
-        <div className={styles.display}>
-          <span className={styles.value}>{defaultValue}</span>
-          <span className={styles.unit}>nights</span>
-        </div>
+        <span className={styles.value}>{value}</span>
       </div>
-      <div className={styles.labels}>
-        <span>{min} nights</span>
-        <span>{max} nights</span>
-      </div>
+      <span className={styles.unit}>days</span>
     </div>
   )
 }

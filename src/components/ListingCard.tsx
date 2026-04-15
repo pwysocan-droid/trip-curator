@@ -1,37 +1,22 @@
-import {Listing} from '@/lib/types'
 import styles from '@/styles/ListingCard.module.css'
 
 interface ListingCardProps {
-  listing: Listing
   type: 'stay' | 'experience' | 'service'
-  priceLabel: string
+  name: string
+  description: string
+  price: string
+  distanceLabel: string
 }
 
-export default function ListingCard({listing, type, priceLabel}: ListingCardProps) {
-  const mainImage = listing.images?.[0]?.url || '/placeholder.jpg'
-
+export default function ListingCard({type, name, description, price, distanceLabel}: ListingCardProps) {
   return (
-    <div className={`${styles.card} ${styles[type]}`}>
-      <div className={styles.image}>
-        <img src={mainImage} alt={listing.name} loading="lazy" />
-        {listing.rating && (
-          <div className={styles.rating}>
-            <span className={styles.stars}>★</span>
-            <span>{listing.rating.toFixed(2)}</span>
-          </div>
-        )}
-      </div>
-
-      <div className={styles.content}>
-        <h3 className={styles.title}>{listing.name}</h3>
-        <p className={styles.location}>{listing.location}</p>
-
-        <div className={styles.meta}>
-          <p className={styles.price}>{priceLabel}</p>
-          {listing.reviews > 0 && (
-            <p className={styles.reviews}>·  {listing.reviews} reviews</p>
-          )}
-        </div>
+    <div className={styles.card}>
+      <span className={styles.typeLabel}>{type}</span>
+      <p className={styles.name}>{name}</p>
+      <p className={styles.description}>{description}</p>
+      <div className={styles.footer}>
+        <span className={styles.price}>{price}</span>
+        <span className={styles.distance}>{distanceLabel}</span>
       </div>
     </div>
   )

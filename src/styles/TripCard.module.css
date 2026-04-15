@@ -1,162 +1,112 @@
 .card {
-  border: var(--border-outer);
-  padding: var(--space-xl);
-  background-color: var(--color-white);
-  display: grid;
-  grid-template-columns: 1fr 400px;
-  gap: var(--space-xl);
-  align-items: start;
+  padding: var(--space-lg) var(--space-xl);
+  border-bottom: 1px solid var(--color-ink);
+  background-color: var(--color-ground);
+}
+
+.last {
+  border-bottom: none;
 }
 
 .headline {
-  grid-column: 1 / -1;
-  font-family: var(--font-display);
-  font-size: 32px;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
   color: var(--color-ink);
-  margin: 0 0 var(--space-md) 0;
+  line-height: 1.5;
 }
 
 .blurb {
-  grid-column: 1 / -1;
-  font-size: 14px;
-  line-height: 1.8;
+  font-size: 11px;
   color: var(--color-ink);
-  margin: 0 0 var(--space-lg) 0;
-  border-bottom: var(--border-divider);
-  padding-bottom: var(--space-lg);
+  opacity: 0.7;
+  margin-bottom: var(--space-lg);
+  line-height: 1.6;
+  max-width: 680px;
 }
 
 .listings {
-  grid-column: 1 / -1;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: var(--space-md);
+  gap: 12px;
   margin-bottom: var(--space-lg);
 }
 
 .mapContainer {
-  grid-column: 2;
-  grid-row: 4 / 7;
-  border: var(--border-divider);
-  border-radius: 0;
+  width: 100%;
+  height: 240px;
+  border: 1px solid var(--color-ink);
   overflow: hidden;
-  min-height: 400px;
+  margin-bottom: var(--space-lg);
 }
 
 .footer {
-  grid-column: 1;
-  grid-row: 4;
-  border-top: var(--border-divider);
-  border-bottom: var(--border-divider);
-  padding: var(--space-lg) 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  border-top: 1px solid var(--color-ink);
+  padding-top: var(--space-md);
 }
 
-.persona {
-  font-size: 12px;
+.footerLeft {
+  display: flex;
+  gap: var(--space-xl);
 }
 
-.label {
-  font-weight: 700;
-  text-transform: uppercase;
+.footerItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.footerLabel {
+  font-size: 9px;
   letter-spacing: 0.1em;
-  color: var(--color-secondary);
-  margin-right: var(--space-sm);
-}
-
-.pricing {
-  text-align: right;
-}
-
-.total {
-  font-size: 18px;
-  font-weight: 700;
+  text-transform: uppercase;
   color: var(--color-ink);
-  margin: 0;
+  opacity: 0.6;
 }
 
-.breakdown {
-  font-size: 11px;
-  color: var(--color-secondary);
-  margin: var(--space-xs) 0 0 0;
+.footerValue {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-ink);
 }
 
 .bookButton {
-  grid-column: 1;
-  grid-row: 5;
-  width: 100%;
-  padding: var(--space-md);
-  background-color: var(--color-accent);
-  color: var(--color-white);
-  border: none;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  cursor: pointer;
-  transition: all 0.2s ease;
   font-family: var(--font-mono);
-  font-size: 13px;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border: 1px solid var(--color-accent);
+  background: var(--color-accent);
+  color: var(--color-ground);
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 600;
 }
 
 .bookButton:hover {
-  opacity: 0.9;
-  transform: translateY(-1px);
+  opacity: 0.88;
 }
 
-/* Mobile: stack vertically */
-@media (max-width: 1024px) {
+@media (max-width: 768px) {
   .card {
-    grid-template-columns: 1fr;
-    gap: var(--space-lg);
+    padding: var(--space-lg);
   }
 
   .listings {
     grid-template-columns: 1fr;
   }
 
-  .mapContainer {
-    grid-column: 1;
-    grid-row: auto;
-    min-height: 300px;
-  }
-
   .footer {
-    grid-column: 1;
-    grid-row: auto;
     flex-direction: column;
     align-items: flex-start;
     gap: var(--space-md);
   }
 
-  .pricing {
-    text-align: left;
-  }
-
   .bookButton {
-    grid-column: 1;
-    grid-row: auto;
-  }
-}
-
-@media (max-width: 640px) {
-  .card {
-    padding: var(--space-lg);
-    gap: var(--space-md);
-  }
-
-  .headline {
-    font-size: 24px;
-  }
-
-  .blurb {
-    font-size: 13px;
-  }
-
-  .mapContainer {
-    min-height: 250px;
+    width: 100%;
+    text-align: center;
   }
 }
