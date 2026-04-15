@@ -1,0 +1,755 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2026-04-14",
+    "regions": ["provence"],
+    "totalListings": 18,
+    "note": "Mock dataset generated from real Airbnb listings. Design structure mirrors exact Airbnb UI patterns."
+  },
+  "stays": [
+    {
+      "id": "stay-001",
+      "name": "Le patio de Collias",
+      "type": "room_in_bed_breakfast",
+      "region": "provence",
+      "location": "Collias, Occitanie, France",
+      "lat": 43.9735,
+      "lng": 4.7324,
+      "guests": 1,
+      "bedrooms": 0,
+      "beds": "1 double bed",
+      "baths": 1,
+      "price": 298,
+      "pricePerNight": 298,
+      "totalForFive": 1490,
+      "currency": "USD",
+      "rating": 5.0,
+      "reviews": 4,
+      "host": {
+        "name": "Angèle",
+        "avatar": "https://placeholder.com/40",
+        "isSuperhost": true,
+        "yearsHosting": 1,
+        "responseRate": "100%",
+        "responseTime": "within an hour"
+      },
+      "badges": [
+        "guest_favorite",
+        "exceptional_checkin",
+        "unbeatable_location"
+      ],
+      "description": "In the heart of the village of Collias, in a 13th century stone house, this exceptional place immerses you in a unique atmosphere, combining charm and serenity. The guest house has three bedrooms in total, with a shared summer kitchen available to guests.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/stone-house",
+          "alt": "Stone courtyard with pool"
+        },
+        {
+          "url": "https://placeholder.com/600x400/bedroom",
+          "alt": "Historic bedroom with arched ceiling"
+        },
+        {
+          "url": "https://placeholder.com/600x400/pool",
+          "alt": "Private pool in courtyard"
+        }
+      ],
+      "amenities": [
+        "Lake access",
+        "Kitchen",
+        "Wifi",
+        "Pool",
+        "Air conditioning",
+        "Breakfast",
+        "Lock on bedroom door",
+        "Carbon monoxide alarm",
+        "Smoke alarm",
+        "Workspace"
+      ],
+      "reviewHighlights": [
+        { "tag": "Breakfast", "count": 3 },
+        { "tag": "Hospitality", "count": 3 },
+        { "tag": "Location", "count": 2 }
+      ],
+      "datesAvailable": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-09-30"
+      },
+      "ratingBreakdown": {
+        "cleanliness": 5.0,
+        "accuracy": 5.0,
+        "checkin": 5.0,
+        "communication": 5.0,
+        "location": 5.0,
+        "value": 5.0
+      }
+    },
+    {
+      "id": "stay-002",
+      "name": "Prestigious duplex with rooftop terrace in the historic heart",
+      "type": "entire_apartment",
+      "region": "provence",
+      "location": "Aix-en-Provence, Provence-Alpes-Côte d'Azur, France",
+      "lat": 43.5298,
+      "lng": 5.4474,
+      "guests": 3,
+      "bedrooms": 1,
+      "beds": "1 bed",
+      "baths": 1,
+      "price": 261,
+      "pricePerNight": 261,
+      "totalForFive": 1306,
+      "currency": "USD",
+      "rating": 4.95,
+      "reviews": 21,
+      "host": {
+        "name": "Rikke",
+        "avatar": "https://placeholder.com/40",
+        "isSuperhost": true,
+        "yearsHosting": 8,
+        "responseRate": "100%",
+        "responseTime": "within an hour"
+      },
+      "badges": [
+        "guest_favorite",
+        "top_10_percent",
+        "self_checkin",
+        "beautiful_area"
+      ],
+      "description": "This 80 m2 air-conditioned duplex for 3 people is conveniently located in the heart of Aix-en-Provence. It has a bathroom that opens onto the master bedroom. The superb south-facing roof terrace will allow you to make the most of the sunny days of Provence with a wonderful view of the city and the famous Sainte-Victoire.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/rooftop-terrace",
+          "alt": "Rooftop terrace with city views"
+        },
+        {
+          "url": "https://placeholder.com/600x400/living-room",
+          "alt": "Modern living room with high ceilings"
+        },
+        {
+          "url": "https://placeholder.com/600x400/view",
+          "alt": "Sainte-Victoire mountain view"
+        }
+      ],
+      "amenities": [
+        "Kitchen",
+        "Wifi",
+        "Dedicated workspace",
+        "Washer",
+        "Air conditioning",
+        "Private patio/balcony",
+        "Pack 'n play/Travel crib",
+        "Hair dryer",
+        "Refrigerator",
+        "Carbon monoxide alarm",
+        "Smoke alarm"
+      ],
+      "reviewHighlights": [
+        { "tag": "View", "count": 12 },
+        { "tag": "Location", "count": 13 },
+        { "tag": "Indoor spaces", "count": 8 },
+        { "tag": "Decor", "count": 4 },
+        { "tag": "Sleep quality", "count": 3 }
+      ],
+      "datesAvailable": {
+        "startDate": "2026-04-20",
+        "endDate": "2026-10-15"
+      },
+      "ratingBreakdown": {
+        "cleanliness": 4.8,
+        "accuracy": 5.0,
+        "checkin": 5.0,
+        "communication": 5.0,
+        "location": 5.0,
+        "value": 4.9
+      }
+    },
+    {
+      "id": "stay-003",
+      "name": "The Hidden House",
+      "type": "entire_house",
+      "region": "provence",
+      "location": "Saint-Rémy-de-Provence, Provence-Alpes-Côte d'Azur, France",
+      "lat": 43.7856,
+      "lng": 4.8316,
+      "guests": 4,
+      "bedrooms": 2,
+      "beds": "2 beds",
+      "baths": 2,
+      "price": 354,
+      "pricePerNight": 354,
+      "totalForFive": 1770,
+      "currency": "USD",
+      "rating": 5.0,
+      "reviews": 4,
+      "host": {
+        "name": "Jerome",
+        "avatar": "https://placeholder.com/40",
+        "isSuperhost": true,
+        "yearsHosting": 11,
+        "responseRate": "100%",
+        "responseTime": "within an hour"
+      },
+      "badges": [
+        "guest_favorite",
+        "exceptional_checkin",
+        "beautiful_walkable",
+        "at_home_coffee"
+      ],
+      "description": "Charming house hidden in the heart of the village. Completely renovated and air-conditioned. 1 suite on the ground floor with shower room and toilet and a reading area opening onto a small quiet garden. On the 1st floor, a beautiful living room opens onto a terrace where you can have breakfast, a cozy living room with a period fireplace and a fully equipped kitchen.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/living-area",
+          "alt": "Bright living area with fireplace"
+        },
+        {
+          "url": "https://placeholder.com/600x400/bedroom",
+          "alt": "Comfortable bedroom"
+        },
+        {
+          "url": "https://placeholder.com/600x400/garden",
+          "alt": "Private garden courtyard"
+        }
+      ],
+      "amenities": [
+        "Kitchen",
+        "Wifi",
+        "Dedicated workspace",
+        "Free parking on premises",
+        "TV",
+        "Washer",
+        "Air conditioning",
+        "Private patio/balcony",
+        "Hair dryer",
+        "Carbon monoxide alarm",
+        "Smoke alarm",
+        "Espresso machine"
+      ],
+      "reviewHighlights": [
+        { "tag": "Quiet", "count": 2 },
+        { "tag": "Location", "count": 2 },
+        { "tag": "Hospitality", "count": 2 }
+      ],
+      "datesAvailable": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-10-30"
+      },
+      "ratingBreakdown": {
+        "cleanliness": 5.0,
+        "accuracy": 5.0,
+        "checkin": 5.0,
+        "communication": 5.0,
+        "location": 5.0,
+        "value": 5.0
+      }
+    },
+    {
+      "id": "stay-004",
+      "name": "The Luberon House",
+      "type": "entire_house",
+      "region": "provence",
+      "location": "Gordes, Provence-Alpes-Côte d'Azur, France",
+      "lat": 43.9191,
+      "lng": 5.1926,
+      "guests": 6,
+      "bedrooms": 3,
+      "beds": "3 beds",
+      "baths": 3,
+      "price": 1020,
+      "pricePerNight": 1020,
+      "totalForFive": 5100,
+      "currency": "USD",
+      "rating": 5.0,
+      "reviews": 2,
+      "host": {
+        "name": "Elodie",
+        "avatar": "https://placeholder.com/40",
+        "isSuperhost": false,
+        "yearsHosting": 0.17,
+        "responseRate": "100%",
+        "responseTime": "within a few hours",
+        "isNew": true
+      },
+      "badges": [
+        "guest_favorite",
+        "mountain_valley_views",
+        "beautiful_walkable",
+        "new"
+      ],
+      "description": "In the heart of Gordes, this beautiful 17th century house has been completely renovated. The balcony has amazing views of the Luberon. With its historic architecture, high ceilings and stone basin dug into the rock of Gordes, heated, filtered and purified, the house is ideally located near the shops of a lively village. All bedrooms as well as the living room have AC.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/terrace-view",
+          "alt": "Dining terrace with Luberon views"
+        },
+        {
+          "url": "https://placeholder.com/600x400/sunset",
+          "alt": "Golden hour landscape view"
+        },
+        {
+          "url": "https://placeholder.com/600x400/interior",
+          "alt": "Historic stone interior"
+        }
+      ],
+      "amenities": [
+        "Mountain view",
+        "Valley view",
+        "Kitchen",
+        "Wifi",
+        "Dedicated workspace",
+        "Free street parking",
+        "Private indoor pool (heated, 24h)",
+        "TV",
+        "Free washer – In unit",
+        "Carbon monoxide alarm",
+        "Smoke alarm",
+        "Air conditioning"
+      ],
+      "reviewHighlights": [],
+      "datesAvailable": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-11-30"
+      },
+      "ratingBreakdown": {
+        "cleanliness": null,
+        "accuracy": null,
+        "checkin": null,
+        "communication": null,
+        "location": null,
+        "value": null
+      }
+    },
+    {
+      "id": "stay-005",
+      "name": "The suite at Eze village Sea View",
+      "type": "entire_suite",
+      "region": "provence",
+      "location": "Èze, Provence-Alpes-Côte d'Azur, France",
+      "lat": 43.7280,
+      "lng": 7.3605,
+      "guests": 2,
+      "bedrooms": 1,
+      "beds": "1 bed",
+      "baths": 1,
+      "price": 389,
+      "pricePerNight": 389,
+      "totalForFive": 1945,
+      "currency": "USD",
+      "rating": 4.97,
+      "reviews": 148,
+      "host": {
+        "name": "Sylviane",
+        "avatar": "https://placeholder.com/40",
+        "isSuperhost": true,
+        "yearsHosting": 13,
+        "responseRate": "100%",
+        "responseTime": "within an hour"
+      },
+      "badges": [
+        "guest_favorite",
+        "top_5_percent",
+        "outdoor_entertainment",
+        "great_checkin"
+      ],
+      "description": "Half way from Nice and Monaco, in Eze pedestrian medieval village charming suite in a XVI century small house with a roof terrace overlooking the mediterranean sea. Living and sitting room with fireplace on the first level, then the bedroom and a semi opened bathroom with a lighted bath and shower. A magic and romantic accommodation right in the middle of the old village of Eze famous for its hand craft, its art galleries, its restaurants and the exotic garden at the top.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/sea-view",
+          "alt": "Panoramic Mediterranean view from terrace"
+        },
+        {
+          "url": "https://placeholder.com/600x400/bedroom-suite",
+          "alt": "Cozy bedroom with period details"
+        },
+        {
+          "url": "https://placeholder.com/600x400/terrace-evening",
+          "alt": "Terrace at golden hour"
+        }
+      ],
+      "amenities": [
+        "Bay view",
+        "Sea view",
+        "Beach access",
+        "Wifi",
+        "Dedicated workspace",
+        "Free parking on premises",
+        "TV with standard cable",
+        "Air conditioning",
+        "Bathtub",
+        "Private patio/balcony",
+        "Hair dryer",
+        "Carbon monoxide alarm",
+        "Smoke alarm"
+      ],
+      "reviewHighlights": [
+        { "tag": "View", "count": 92 },
+        { "tag": "Location", "count": 73 },
+        { "tag": "Hospitality", "count": 83 },
+        { "tag": "Beach", "count": 4 },
+        { "tag": "Bathroom", "count": 20 },
+        { "tag": "Sleep quality", "count": 14 }
+      ],
+      "datesAvailable": {
+        "startDate": "2026-06-01",
+        "endDate": "2026-09-30"
+      },
+      "ratingBreakdown": {
+        "cleanliness": 5.0,
+        "accuracy": 5.0,
+        "checkin": 4.9,
+        "communication": 5.0,
+        "location": 5.0,
+        "value": 4.9
+      }
+    },
+    {
+      "id": "stay-006",
+      "name": "Villa Medjé, Corniche Kennedy 100 m from the sea",
+      "type": "entire_villa",
+      "region": "provence",
+      "location": "Marseille, Provence-Alpes-Côte d'Azur, France",
+      "lat": 43.2391,
+      "lng": 5.3629,
+      "guests": 4,
+      "bedrooms": 2,
+      "beds": "2 queen beds",
+      "baths": 1.5,
+      "price": 568,
+      "pricePerNight": 568,
+      "totalForFive": 2840,
+      "currency": "USD",
+      "rating": 5.0,
+      "reviews": 38,
+      "host": {
+        "name": "Pénélope",
+        "avatar": "https://placeholder.com/40",
+        "isSuperhost": false,
+        "yearsHosting": 2,
+        "responseRate": "100%",
+        "responseTime": "within an hour"
+      },
+      "badges": [
+        "guest_favorite",
+        "top_5_percent",
+        "self_checkin",
+        "beautiful_area"
+      ],
+      "description": "Villa Medjé is the experience of an authentic and warm Marseille house close to the sea (100 m) and the shops of Malmousque Cove, a well-kept secret. Right there, nestled between plane trees and umbrella pines, in the heights of the valleys of the corniche, Villa Medjé offers an exceptional bird's eye view of the Mediterranean. 100 m2 of happiness to be privatized.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/sea-window",
+          "alt": "Sea view from main bedroom window"
+        },
+        {
+          "url": "https://placeholder.com/600x400/exterior",
+          "alt": "Villa exterior with garden"
+        },
+        {
+          "url": "https://placeholder.com/600x400/living-space",
+          "alt": "Tastefully decorated living area"
+        }
+      ],
+      "amenities": [
+        "Beach access",
+        "Kitchen",
+        "Wifi",
+        "Free street parking",
+        "TV",
+        "Washer",
+        "Free dryer – In unit",
+        "Central air conditioning",
+        "Private patio/balcony",
+        "Luggage dropoff allowed",
+        "Smoke alarm",
+        "Carbon monoxide alarm"
+      ],
+      "reviewHighlights": [
+        { "tag": "View", "count": 15 },
+        { "tag": "Decor", "count": 12 },
+        { "tag": "Location", "count": 17 },
+        { "tag": "Hospitality", "count": 20 },
+        { "tag": "Indoor spaces", "count": 9 },
+        { "tag": "Beach", "count": 3 }
+      ],
+      "datesAvailable": {
+        "startDate": "2026-05-01",
+        "endDate": "2026-10-31"
+      },
+      "ratingBreakdown": {
+        "cleanliness": 5.0,
+        "accuracy": 5.0,
+        "checkin": 5.0,
+        "communication": 5.0,
+        "location": 5.0,
+        "value": 5.0
+      }
+    }
+  ],
+  "experiences": [
+    {
+      "id": "exp-001",
+      "name": "Local wine tasting in Collias wine village",
+      "type": "wine_tasting",
+      "region": "provence",
+      "location": "Collias, France",
+      "lat": 43.9735,
+      "lng": 4.7324,
+      "price": 85,
+      "duration": "3 hours",
+      "groupSize": "2–8 guests",
+      "rating": 4.9,
+      "reviews": 47,
+      "host": {
+        "name": "Michel"
+      },
+      "description": "Discover the heart of Occitanie wine country. Visit a small family winery, taste 4 local wines paired with local cheese and charcuterie. Learn about the terroir and winemaking traditions from someone who grew up here.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/wine-tasting",
+          "alt": "Wine glasses with local vineyard view"
+        }
+      ]
+    },
+    {
+      "id": "exp-002",
+      "name": "Provençal market tour & cooking class",
+      "type": "cooking_class",
+      "region": "provence",
+      "location": "Aix-en-Provence, France",
+      "lat": 43.5298,
+      "lng": 5.4474,
+      "price": 125,
+      "duration": "4 hours",
+      "groupSize": "2–6 guests",
+      "rating": 5.0,
+      "reviews": 89,
+      "host": {
+        "name": "Claire"
+      },
+      "description": "Start at Aix's famous morning market. Learn to select seasonal produce like a local. Then prepare a 3-course Provençal lunch together in a beautiful historic kitchen. Includes wine pairing and recipes to take home.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/market-cooking",
+          "alt": "Fresh vegetables at morning market"
+        }
+      ]
+    },
+    {
+      "id": "exp-003",
+      "name": "Medieval village walking tour in Saint-Rémy",
+      "type": "walking_tour",
+      "region": "provence",
+      "location": "Saint-Rémy-de-Provence, France",
+      "lat": 43.7856,
+      "lng": 4.8316,
+      "price": 65,
+      "duration": "2.5 hours",
+      "groupSize": "1–10 guests",
+      "rating": 4.95,
+      "reviews": 34,
+      "host": {
+        "name": "Sophie"
+      },
+      "description": "Wander narrow stone streets with a local guide. Discover hidden courtyards, Renaissance fountains, and the places that inspired Van Gogh. Includes stop at a traditional café for local aperitif.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/village-walk",
+          "alt": "Medieval stone streets and fountains"
+        }
+      ]
+    },
+    {
+      "id": "exp-004",
+      "name": "Lavender field sunset picnic in Gordes",
+      "type": "picnic_experience",
+      "region": "provence",
+      "location": "Gordes, France",
+      "lat": 43.9191,
+      "lng": 5.1926,
+      "price": 95,
+      "duration": "3 hours",
+      "groupSize": "2–4 guests",
+      "rating": 5.0,
+      "reviews": 22,
+      "host": {
+        "name": "Laurent"
+      },
+      "description": "Private picnic in a working lavender field during golden hour. Locally-sourced charcuterie, cheese, fresh bread, rosé wine, and homemade dessert. Watch the sun set over the Luberon mountains.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/lavender-sunset",
+          "alt": "Picnic setup in lavender field at sunset"
+        }
+      ]
+    },
+    {
+      "id": "exp-005",
+      "name": "Ézé artisan craft workshop & art gallery tour",
+      "type": "art_workshop",
+      "region": "provence",
+      "location": "Èze, France",
+      "lat": 43.7280,
+      "lng": 7.3605,
+      "price": 75,
+      "duration": "2 hours",
+      "groupSize": "1–6 guests",
+      "rating": 4.92,
+      "reviews": 58,
+      "host": {
+        "name": "Gabrielle"
+      },
+      "description": "Meet local artisans in their studios. Try glassblowing, pottery, or textile work with a master craftsperson. Tour the medieval village's art galleries. UNESCO coastal views included.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/artisan-glass",
+          "alt": "Glassblowing demonstration in studio"
+        }
+      ]
+    },
+    {
+      "id": "exp-006",
+      "name": "Marseille coastal hike & calanque swimming",
+      "type": "hiking_swimming",
+      "region": "provence",
+      "location": "Marseille, France",
+      "lat": 43.2391,
+      "lng": 5.3629,
+      "price": 55,
+      "duration": "4 hours",
+      "groupSize": "1–8 guests",
+      "rating": 4.88,
+      "reviews": 41,
+      "host": {
+        "name": "Antoine"
+      },
+      "description": "Hike through Mediterranean pine forest to hidden calanques (coastal coves). Swim in turquoise water, explore sea caves. Includes snacks and fresh lemonade. Moderate fitness level required.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/calanque-swim",
+          "alt": "Turquoise water in coastal calanque"
+        }
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "svc-001",
+      "name": "La Maison du Patio – Provençal bistro",
+      "type": "restaurant",
+      "region": "provence",
+      "location": "Collias, France",
+      "lat": 43.9740,
+      "lng": 4.7320,
+      "priceRange": "€€",
+      "cuisine": "Provençal, French",
+      "rating": 4.7,
+      "reviews": 128,
+      "description": "Hidden courtyard bistro in the heart of the village. Family recipes, seasonal vegetables, local wine. Outdoor seating surrounded by climbing jasmine. Closed Mondays.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/bistro-patio",
+          "alt": "Courtyard dining with greenery"
+        }
+      ]
+    },
+    {
+      "id": "svc-002",
+      "name": "Le Jasmin spa – wellness retreat",
+      "type": "spa",
+      "region": "provence",
+      "location": "Aix-en-Provence, France",
+      "lat": 43.5300,
+      "lng": 5.4470,
+      "priceRange": "€€€",
+      "cuisine": null,
+      "rating": 4.9,
+      "reviews": 84,
+      "description": "Historic mansion converted into luxury spa. Lavender oil massages, facials with organic Provençal products, thermal baths. By appointment only.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/spa-relax",
+          "alt": "Spa treatment room with natural light"
+        }
+      ]
+    },
+    {
+      "id": "svc-003",
+      "name": "Restaurant Sous Les Etoiles",
+      "type": "restaurant",
+      "region": "provence",
+      "location": "Saint-Rémy-de-Provence, France",
+      "lat": 43.7860,
+      "lng": 4.8310,
+      "priceRange": "€€€",
+      "cuisine": "Contemporary French",
+      "rating": 4.8,
+      "reviews": 156,
+      "description": "Michelin-recommended. Chef focuses on heirloom vegetables and local meat. Intimate tables. Terrace garden seating. Book 2–3 weeks ahead.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/fine-dining",
+          "alt": "Plated dish with garden herbs"
+        }
+      ]
+    },
+    {
+      "id": "svc-004",
+      "name": "Abbaye de Sénanque gift shop & café",
+      "type": "cafe",
+      "region": "provence",
+      "location": "Gordes, France",
+      "lat": 43.9200,
+      "lng": 5.1820,
+      "priceRange": "€",
+      "cuisine": "Café, light lunch",
+      "rating": 4.6,
+      "reviews": 72,
+      "description": "Adjoining the medieval monastery. Lavender-themed pastries, local honey, herbal teas. Peaceful garden seating overlooking the abbey. Perfect for morning coffee.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/abbey-cafe",
+          "alt": "Café overlooking Abbaye with lavender fields"
+        }
+      ]
+    },
+    {
+      "id": "svc-005",
+      "name": "L'Exotique restaurant – sea view dining",
+      "type": "restaurant",
+      "region": "provence",
+      "location": "Èze, France",
+      "lat": 43.7280,
+      "lng": 7.3610,
+      "priceRange": "€€€",
+      "cuisine": "Mediterranean, seafood",
+      "rating": 4.85,
+      "reviews": 203,
+      "description": "Perched on village cliffside overlooking Mediterranean. Daily fish specials, bouillabaisse, locally-caught sea urchin. Sunset reservations recommended.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/sea-view-dining",
+          "alt": "Restaurant terrace with Mediterranean coastline"
+        }
+      ]
+    },
+    {
+      "id": "svc-006",
+      "name": "Le Petit Malmousque – fish market bistro",
+      "type": "restaurant",
+      "region": "provence",
+      "location": "Marseille, France",
+      "lat": 43.2395,
+      "lng": 5.3625,
+      "priceRange": "€€",
+      "cuisine": "Seafood, Provençal",
+      "rating": 4.75,
+      "reviews": 194,
+      "description": "Steps from the harbor. Pick your fish from the morning catch. Grilled simply with olive oil, herbs, lemon. Local aperitif wines. Bustling, authentic Marseille energy.",
+      "images": [
+        {
+          "url": "https://placeholder.com/600x400/fish-market",
+          "alt": "Fresh seafood on ice display"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+.main {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--color-ground);
+  padding: var(--space-lg);
+}
+
+.hero {
+  max-width: 1200px;
+  margin: 0 auto var(--space-xl);
+  border: var(--border-outer);
+  padding: var(--space-2xl);
+  background-color: var(--color-white);
+  text-align: center;
+}
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-size: 64px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-ink);
+  margin-bottom: var(--space-md);
+}
+
+.vibe {
+  font-size: 16px;
+  color: var(--color-secondary);
+  margin: 0;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.controls {
+  max-width: 1200px;
+  margin: 0 auto var(--space-xl);
+  border: var(--border-outer);
+  padding: var(--space-lg);
+  background-color: var(--color-white);
+}
+
+.tripsContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-xl);
+}
+
+.noResults {
+  text-align: center;
+  color: var(--color-secondary);
+  padding: var(--space-2xl);
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: var(--space-md);
+  }
+
+  .hero {
+    padding: var(--space-lg);
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .vibe {
+    font-size: 14px;
+  }
+}
